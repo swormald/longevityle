@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore longevity clinics, companies, and aging research centers around the world.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <title>Longevity Map</title>
+</head>
+<body>
+  <main class="layout">
+    <section class="map" aria-label="Interactive world globe">
+      <div class="map-stage">
+        <div id="globe"></div>
+        <div class="map-loader" role="status" aria-label="Loading globe">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </div>
+      </div>
+      <div class="map-controls">
+        <a class="repo-link" href="https://github.com/swormald/longevityle" aria-label="Back to the GitHub repository">&lt;&lt;</a>
+        <button id="rotation-toggle" type="button" aria-label="Play rotation" hidden></button>
+        <p id="map-status" role="status" hidden></p>
+      </div>
+    </section>
+    <aside class="site-panel" aria-label="Longevity sites">
+      <div class="site-heading">
+        <h2 id="site-name" aria-live="polite"></h2>
+        <button class="panel-toggle" type="button" aria-controls="site-details" aria-expanded="false" aria-label="Show site details"></button>
+        <select id="site-picker" aria-label="Choose a longevity site"></select>
+      </div>
+      <section id="site-details" aria-live="polite">
+        <p id="site-location"></p>
+        <dl>
+          <div id="site-address-row" hidden><dt>Address</dt><dd id="site-address"></dd></div>
+          <div><dt>Focus</dt><dd id="site-focus"></dd></div>
+          <div><dt>Site type</dt><dd id="site-type"></dd></div>
+        </dl>
+        <a class="website-preview" id="site-website" target="_blank" rel="noopener noreferrer">
+          <span class="website-preview-label">Official website</span>
+          <span id="site-website-domain"></span>
+          <span class="website-preview-arrow" aria-hidden="true">↗</span>
+        </a>
+      </section>
+      <footer class="map-credits" aria-label="Map data credits">
+        <a href="https://www.naturalearthdata.com/">Natural Earth</a>
+        <span id="road-attribution" hidden>
+          · <a href="https://openfreemap.org/">OpenFreeMap</a>
+          · <a href="https://openmaptiles.org/">©&nbsp;OpenMapTiles</a>
+          · Data from <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+        </span>
+      </footer>
+    </aside>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

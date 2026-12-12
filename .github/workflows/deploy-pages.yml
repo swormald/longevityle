@@ -1,4 +1,4 @@
-name: Deploy AevOmics to GitHub Pages
+name: Deploy Aspectaris Longevity Map to GitHub Pages
 
 on:
   push:

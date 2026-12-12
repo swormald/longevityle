@@ -1,8 +1,8 @@
-# Longevityle
+# Aspectaris Longevity Map
 
 An interactive map of longevity clinics, companies, and research centers.
 
-[Open the map](https://swormald.github.io/aevomics/)
+[Open the map](https://swormald.github.io/aspectaris-app-longevity-map/)
 
 [Style guide](docs/style-guide.md)
 

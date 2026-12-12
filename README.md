@@ -2,7 +2,7 @@
 
 An interactive map of longevity clinics, companies, and research centers.
 
-[Open the map](https://swormald.github.io/longevityle/)
+[Open the map](https://swormald.github.io/aevomics/)
 
 [Style guide](docs/style-guide.md)
 
